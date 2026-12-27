@@ -218,6 +218,53 @@ tempCodeRunnerFile.py
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# AWS credentials
+.aws/
+credentials/
+secrets/
+
+# IoT certificates and private keys
+certificates/
+certs/
+*.pem
+*.key
+*.crt
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.local.json
+config.local.yaml
+
+# Raspberry Pi and local databases
+*.db
+*.sqlite3
+
+# Generated sensor data
+data/raw/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
 
 # Streamlit
 .streamlit/secrets.toml
+# AWS infrastructure
+.aws-sam/
+cdk.out/
+
+# Additional private key formats
+*.p12
+*.pfx
+
+# Frontend development
+node_modules/
+.next/
+
+# Additional local configuration
+config.local.yml
